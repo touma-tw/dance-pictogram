@@ -3,14 +3,14 @@
   "_comment": "Version pointer for the Dance Pictogram app. The app reads this at startup to learn where the song catalogue lives and whether a newer build exists. Published at the repo root so it can be edited without cutting a release. Mirrored by jsDelivr for regions where raw.githubusercontent.com is blocked.",
   "index_url": "https://github.com/touma-tw/dance-pictogram/releases/download/index/index.json",
   "app": {
-    "version": "1.0.9",
-    "url": "https://pub-78e1697ecd234f1690646ae851e1ecec.r2.dev/app/DancePictogram-1.0.9.zip",
-    "sha256": "e4965b59171350b18c3637b72049e5750bfef2133ba9fb4211c0f494ade64cd3",
-    "bytes": 102495396,
+    "version": "1.0.10",
+    "url": "https://pub-78e1697ecd234f1690646ae851e1ecec.r2.dev/app/DancePictogram-1.0.10.zip",
+    "sha256": "de2d46ca705e8f8683e8131c4934bd8e87bb7d7cefee764d667acff9eea7de8a",
+    "bytes": 102572451,
     "notes_url": "https://github.com/touma-tw/dance-pictogram/releases",
     "mirrors": [
-      "https://github.com/touma-tw/dance-pictogram/releases/download/app-1.0.9/DancePictogram-1.0.9.zip"
+      "https://github.com/touma-tw/dance-pictogram/releases/download/app-1.0.10/DancePictogram-1.0.10.zip"
     ],
-    "sig": "1aa2ed23797cf11ae72fa8a8500dd0781c693cf084b275c5772dd33cf0be12deb21927babc610f3412b87b7b2b8a5549aafdef55d8e791eedff19d3b754a8005"
+    "sig": "c486d0118238cb45cd57f5cea80fd4ffaa2db2e7448ab02094676c7ca1da7e37608212b48a08332cbb51f47c0f9a931f4b8f139b3fa87cbde01a577504e00a0d"
   }
 }
